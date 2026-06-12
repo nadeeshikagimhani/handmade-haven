@@ -32,11 +32,11 @@ const ProductCard = ({ id, image, name, price }) => {
         {/* content */}
         <div className="text-center mt-6">
 
-          <h4 className="text-[14px] lg:text-[16px] lg:max-w-50 mx-auto font-secondary leading-tight font-medium text-heading">
+          <h4 className="text-[14px] lg:text-[16px] lg:max-w-50 mx-auto font-quicksand leading-tight font-medium text-heading">
             {name}
           </h4>
 
-          <p className="text-[17px] font-secondary font-bold mt-2 text-body">
+          <p className="text-[17px] font-quicksand font-bold mt-2 text-body">
             {currency} {price}
           </p>
 

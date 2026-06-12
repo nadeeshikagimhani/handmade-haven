@@ -14,7 +14,7 @@ const SearchBar = () => {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Search item here..."
-          className="w-full bg-transparent outline-none font-secondary tracking-wide text-body text-sm"
+          className="w-full bg-transparent outline-none font-quicksand font-medium tracking-wide text-body text-sm"
         />
         <FiSearch className="w-5 h-5 text-gray-500 cursor-pointer"/>
       </div>

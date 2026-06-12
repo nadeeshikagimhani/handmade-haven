@@ -14,7 +14,7 @@ const SubHero = ({title1, title2, description}) => {
 
     <div className="text-center">
       <Title text1={title1} text2={title2}/>
-      <p className="flex items-center mx-auto font-secondary font-medium text-body text-[14px] w-full lg:w-1/2 lg:text-[16px]">{description}</p>
+      <p className="flex items-center mx-auto font-quicksand font-medium text-body text-[14px] w-full lg:w-1/2 lg:text-[16px]">{description}</p>
 
       {/* serach bar */}
       <SearchBar/>

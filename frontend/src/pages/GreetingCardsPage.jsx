@@ -66,9 +66,9 @@ export default function GreetingCardsPage() {
 
       <div className="px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw] mt-16 flex flex-row justify-between items-center">
 
-        <h4 className="hidden sm:block font-primary font-semibold text-xl">Filters</h4>
+        <h4 className="hidden sm:block font-outfit font-semibold text-xl">Filters</h4>
         <button
-          className="sm:hidden mb-4 border border-gray-300 px-4 py-2 rounded-lg"
+          className="sm:hidden mb-4 border border-gray-300 px-4 py-2 rounded-lg font-outfit font-semibold text-lg"
           onClick={() => setShowFilter(true)}>
               Filters
         </button>
@@ -77,7 +77,7 @@ export default function GreetingCardsPage() {
         <div className="relative w-fit">
             <select
               onChange={(e) => setSortType(e.target.value)}
-              className="appearance-none border border-gray-300 text-sm pl-4 pr-10 py-3 -mt-4 rounded-lg font-primary">
+              className="appearance-none border border-gray-300 text-sm pl-4 pr-10 py-3 -mt-4 rounded-lg font-quicksand font-medium">
                 <option value='relavent'>Sort by: Relavent</option>
                 <option value='low-high'>Sort by: Low-Hight</option>
                 <option value='high-low'>Sort by: High-Low</option>

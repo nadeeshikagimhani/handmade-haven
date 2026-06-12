@@ -36,7 +36,7 @@ const BestSellers = () => {
       <div className="py-16">
         <div className="text-center">
         <Title text1={'Best Selling'} text2={'Handcrafts'}/>
-        <p className="flex items-center mx-auto font-secondary font-medium text-body text-[14px] lg:text-[16px] w-full lg:w-1/2">From minimal wedding stationery to aesthetic tabletop accents, our collections are entirely handmade to bring warmth to your home and joy to your loved ones.</p>
+        <p className="flex items-center mx-auto font-quicksand font-medium text-body text-[14px] lg:text-[16px] w-full lg:w-1/2">From minimal wedding stationery to aesthetic tabletop accents, our collections are entirely handmade to bring warmth to your home and joy to your loved ones.</p>
         </div>
       </div>
 

@@ -12,18 +12,21 @@ const Hero = () => {
 
       {/* hero left */}
       <div className="w-full text-center md:text-left md:w-1/2 py-10 sm:py-0">
-        <h1 className="lg:text-[50px] font-bold lg:leading-16">
+        <h1 className="text-5xl lg:text-[55px] font-outfit font-bold lg:leading-16">
           Crafted by Hand. <br />
           Given from the Heart.
         </h1>
 
-        <p className="font-secondary font-semibold text-body mt-3">
+        <p className="font-quicksand text-sm lg:text-lg font-semibold text-body/80 mt-3">
           Bespoke greeting cards and aesthetic home decor designed to elevate life’s special milestones.
         </p>
 
-        <button className="btn-primary mt-10">
-          Visit Our Store
-        </button>
+        <div className="mt-10">
+          <a className="btn-primary font-quicksand font-semibold">
+            Visit Our Store
+          </a>
+        </div>
+        
       </div>
 
       {/* hero right */}

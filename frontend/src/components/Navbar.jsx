@@ -14,30 +14,30 @@ const Navbar = () => {
   return (
     <div className="flex items-center justify-between py-5 font-medium px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw]">
       <Link to={'/'}>
-        <span className="logo">Handmade Haven.</span>
+        <span className="font-outfit text-primary text-2xl">Handmade Haven.</span>
       </Link>
 
       {/* Nav links */}
-      <ul className='hidden md:flex gap-5 text-sm font-primary text-body mt-2'>
+      <ul className='hidden md:flex gap-5 text-sm font-quicksand font-semibold text-body mt-2'>
 
         <NavLink to='/' className='flex flex-col items-center gap-1'>
           <p>HOME</p>
-          <hr className='w-2/4 border-none h-0.5 bg-[#eb4848] opacity-0 invible'/>
+          <hr className='w-2/4 border-none h-0.5 bg-primary opacity-0 invible'/>
         </NavLink>
 
         <NavLink to='/greeting-card' className='flex flex-col items-center gap-1'>
           <p>GREETING CARDS</p>
-          <hr className='w-2/4 border-none h-0.5 bg-[#eb4848]  opacity-0 invible'/>
+          <hr className='w-2/4 border-none h-0.5 bg-primary  opacity-0 invible'/>
         </NavLink>
 
         <NavLink to='/home-and-deco' className='flex flex-col items-center gap-1'>
           <p>HOME & DECO</p>
-          <hr className='w-2/4 border-none h-0.5 bg-[#eb4848]  opacity-0 invible'/>
+          <hr className='w-2/4 border-none h-0.5 bg-primary  opacity-0 invible'/>
         </NavLink>
 
         <NavLink to='/contact' className='flex flex-col items-center gap-1'>
           <p>CONTACT</p>
-          <hr className='w-2/4 border-none h-0.5 bg-[#eb4848] opacity-0 invible'/>
+          <hr className='w-2/4 border-none h-0.5 bg-primary opacity-0 invible'/>
         </NavLink>
         
       </ul>
@@ -49,11 +49,11 @@ const Navbar = () => {
        <FaRegUser className='w-5 h-5 cursor-pointer'/>
 
         {/* dropdown */}
-        <div className='absolute right-0 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300'>
-          <div className='flex flex-col gap-2 w-36 py-3 px-5 bg-slate-100 text-body font-primary rounded uppercase text-sm'>
-            <p className='cursor-pointer hover:text-[#eb4848]'>My Profile</p>
-            <p className='cursor-pointer hover:text-[#eb4848]'>Orders</p>
-            <p className='cursor-pointer hover:text-[#eb4848]'>Logout</p>
+        <div className='absolute right-0 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible z-50 transition-all duration-300'>
+          <div className='flex flex-col gap-2 w-36 py-3 px-5 bg-slate-100 text-body font-quicksand rounded uppercase text-sm'>
+            <p className='cursor-pointer hover:text-primary'>My Profile</p>
+            <p className='cursor-pointer hover:text-primary'>Orders</p>
+            <p className='cursor-pointer hover:text-primary'>Logout</p>
           </div>
         </div>
       </div>

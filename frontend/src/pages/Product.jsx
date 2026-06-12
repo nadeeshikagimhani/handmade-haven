@@ -6,6 +6,8 @@ import { FaRegStarHalfStroke } from "react-icons/fa6";
 
 const Product = () => {
 
+
+  // using this hook, gets the product's ID
   const {product_id} = useParams();
 
   //take products
@@ -37,11 +39,11 @@ const Product = () => {
   return productData ? (
     <div className="px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw] pt-10 transition-opacity ease-in duration-500 opacity-100">
 
-      <div className="flex gap-12 sm:gap-12 flex-col sm:flex-row">
+      <div className="flex flex-col gap-12 md:flex-row">
         {/* product images */}
-        <div className="flex-1 flex flex-col-reverse gap-3 sm:flex-row">
+        <div className="flex-1 flex flex-col-reverse sm:flex-row">
 
-          <div className="w-full sm:w-[80%]">
+          <div className="w-full">
             <img
             src={productData.image} alt=""
             className="w-full h-auto" />

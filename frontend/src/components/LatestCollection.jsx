@@ -23,7 +23,7 @@ const LatestCollection = () => {
       <div className="mt-5">
         <div className="text-center">
         <Title text1={'Latest'} text2={'Collection'}/>
-        <p className="flex items-center mx-auto font-secondary font-medium text-body text-[14px] w-full lg:w-1/2 lg:text-[16px]">From minimal wedding stationery to aesthetic tabletop accents, our collections are entirely handmade to bring warmth to your home and joy to your loved ones.</p>
+        <p className="flex items-center mx-auto font-quicksand font-medium text-body text-[14px] w-full lg:w-1/2 lg:text-[16px]">From minimal wedding stationery to aesthetic tabletop accents, our collections are entirely handmade to bring warmth to your home and joy to your loved ones.</p>
         </div>
       </div>
 
@@ -31,10 +31,10 @@ const LatestCollection = () => {
       <div>
         <div className="flex justify-between items-center">
         <div className="flex items-center gap-2 mt-8">
-          <p className="w-8 md:w-11 h-0.5 bg-[#eb4848]"></p>
-          <p className="font-semibold font-secondary md:text-base">Greeting Cards</p>
+          <p className="w-8 md:w-11 h-0.5 bg-primary"></p>
+          <p className="font-semibold font-outfit text-lg">Greeting Cards</p>
         </div>
-        <button className="btn-small mt-10">
+        <button className="btn-small mt-10 font-quicksand font-semibold">
         View all Products
       </button>
         </div>
@@ -57,12 +57,12 @@ const LatestCollection = () => {
       <div className="mt-8">
         <div className="flex justify-between items-center">
         <div className="flex items-center gap-2 mt-8">
-          <p className="w-8 md:w-11 h-0.5 bg-[#eb4848]"></p>
-          <p className="font-semibold font-secondary md:text-base">Home & Decos</p>
+          <p className="w-8 md:w-11 h-0.5 bg-primary"></p>
+          <p className="font-semibold font-outfit text-lg">Home & Decos</p>
         </div>
-        <button className="btn-small mt-10">
+        <a className="btn-small mt-10 font-quicksand font-semibold">
         View all Products
-      </button>
+        </a>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 gap-y-6 mt-8">

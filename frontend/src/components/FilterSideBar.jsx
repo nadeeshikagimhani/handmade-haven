@@ -43,17 +43,17 @@ const FilterSideBar = ({
 
         {/* close button mobile */}
         <div className="sm:hidden flex justify-between p-4 mt-4">
-          <h2 className="font-secondary font-bold">Filters</h2>
+          <h2 className="font-outfit font-bold text-xl">Filters</h2>
           <button className="cursor-pointer" onClick={() => setShowFilter(false)}>✕</button>
         </div>
 
         {/* FILTER RENDER */}
         {config.map(section => (
           <div key={section.key} className="p-4 border m-4 sm:m-0 sm:mb-4 rounded-lg border-gray-300">
-            <p className="font-semibold mb-2 font-primary">{section.label}</p>
+            <p className="font-bold mb-2 font-quicksand">{section.label}</p>
 
             {section.options.map(option => (
-              <label key={option} className="block text-sm font-secondary font-semibold">
+              <label key={option} className="block text-sm font-quicksand font-medium">
                 <input
                   type="checkbox"
                   className="mr-2"
